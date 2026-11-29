@@ -21,7 +21,7 @@
         "@frontify/eslint-config-react": "0.17.7",
         "@frontify/frontify-cli": "5.10.3",
         "@frontify/guideline-blocks-settings": "0.25.0",
-        "@types/react": "17.0.93",
+        "@types/react": "17.0.94",
         "@types/react-dom": "17.0.26",
         "autoprefixer": "10.5.4",
         "eslint": "8.57.1",
